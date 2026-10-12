@@ -29,5 +29,3 @@ Here are some ideas to get you started:
 - Virtual Agent
 - VLM/LLM
 - Game
-
-![Kinetic27's github stats](https://github-readme-stats.vercel.app/api?username=HJY&show_icons=true)
