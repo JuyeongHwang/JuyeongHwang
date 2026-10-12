@@ -13,7 +13,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-## 🎮 Juyeong
+## 🎮 JuYeong Hwang
 
 
 ## 💻 Stack
@@ -26,14 +26,8 @@ Here are some ideas to get you started:
 
 ## ✨ Interesting fields
 
-- CG
+- Virtual Agent
+- VLM/LLM
 - Game
-- RL
-
-## 🔥🔥 I’m currently learning ... 
-
-- Machine Learning & Deep Learning
-- Deep Reinforcement Learning
-- Computer Graphics
 
 ![Kinetic27's github stats](https://github-readme-stats.vercel.app/api?username=HJY&show_icons=true)
