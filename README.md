@@ -26,6 +26,5 @@ Here are some ideas to get you started:
 
 ## ✨ Interesting fields
 
-- Virtual Agent
+- Autonomous Vehicles & Agents
 - VLM/LLM
-- Game
